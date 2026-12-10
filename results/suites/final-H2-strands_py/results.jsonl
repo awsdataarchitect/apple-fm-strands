@@ -1,0 +1,32 @@
+{"trial": 0, "task": "h2_01", "cat": "UNCHANGED", "secs": 85, "proxy_requests": 10, "detail": "[15, 20]|[3.5]|"}
+{"trial": 0, "task": "h2_02", "cat": "PASS", "secs": 18, "proxy_requests": 4, "detail": "NEVER ODD OR EVEN!|palindrome: True|"}
+{"trial": 0, "task": "h2_03", "cat": "TIMEOUT", "secs": 120, "proxy_requests": 24, "detail": "ERR ValueError: invalid literal for int() with base 10: 'x7'"}
+{"trial": 0, "task": "h2_04", "cat": "PASS", "secs": 22, "proxy_requests": 6, "detail": "23.0|"}
+{"trial": 0, "task": "h2_05", "cat": "WRONG_OUTPUT", "secs": 15, "proxy_requests": 4, "detail": "1|1|"}
+{"trial": 0, "task": "h2_06", "cat": "WRONG_OUTPUT", "secs": 32, "proxy_requests": 7, "detail": "[('bo', 54), ('di', 47), ('ann', 31), ('cy', 12)]|"}
+{"trial": 0, "task": "h2_07", "cat": "UNCHANGED", "secs": 62, "proxy_requests": 10, "detail": "[1, 2, 3]|[1, 2, 3]|"}
+{"trial": 0, "task": "h2_08", "cat": "UNCHANGED", "secs": 93, "proxy_requests": 12, "detail": "ERR ValueError: too many values to unpack (expected 2, got 4)"}
+{"trial": 1, "task": "h2_01", "cat": "UNCHANGED", "secs": 81, "proxy_requests": 10, "detail": "[15, 20]|[3.5]|"}
+{"trial": 1, "task": "h2_02", "cat": "PASS", "secs": 22, "proxy_requests": 4, "detail": "NEVER ODD OR EVEN!|palindrome: True|"}
+{"trial": 1, "task": "h2_03", "cat": "UNCHANGED", "secs": 77, "proxy_requests": 10, "detail": "ERR ValueError: invalid literal for int() with base 10: 'x7'"}
+{"trial": 1, "task": "h2_04", "cat": "PASS", "secs": 22, "proxy_requests": 5, "detail": "23.0|"}
+{"trial": 1, "task": "h2_05", "cat": "WRONG_OUTPUT", "secs": 17, "proxy_requests": 5, "detail": "1|1|"}
+{"trial": 1, "task": "h2_06", "cat": "WRONG_OUTPUT", "secs": 24, "proxy_requests": 5, "detail": "[('bo', 54), ('di', 47), ('ann', 31), ('cy', 12)]|"}
+{"trial": 1, "task": "h2_07", "cat": "UNCHANGED", "secs": 66, "proxy_requests": 11, "detail": "[1, 2, 3]|[1, 2, 3]|"}
+{"trial": 1, "task": "h2_08", "cat": "TIMEOUT", "secs": 120, "proxy_requests": 23, "detail": "ERR ValueError: too many values to unpack (expected 2, got 4)"}
+{"trial": 2, "task": "h2_01", "cat": "UNCHANGED", "secs": 36, "proxy_requests": 7, "detail": "[15, 20]|[3.5]|"}
+{"trial": 2, "task": "h2_02", "cat": "PASS", "secs": 25, "proxy_requests": 4, "detail": "NEVER ODD OR EVEN!|palindrome: True|"}
+{"trial": 2, "task": "h2_03", "cat": "UNCHANGED", "secs": 84, "proxy_requests": 12, "detail": "ERR ValueError: invalid literal for int() with base 10: 'x7'"}
+{"trial": 2, "task": "h2_04", "cat": "PASS", "secs": 22, "proxy_requests": 5, "detail": "23.0|"}
+{"trial": 2, "task": "h2_05", "cat": "WRONG_OUTPUT", "secs": 26, "proxy_requests": 5, "detail": "1|1|"}
+{"trial": 2, "task": "h2_06", "cat": "WRONG_OUTPUT", "secs": 26, "proxy_requests": 4, "detail": "[('bo', 54), ('di', 47), ('ann', 31), ('cy', 12)]|"}
+{"trial": 2, "task": "h2_07", "cat": "UNCHANGED", "secs": 69, "proxy_requests": 9, "detail": "[1, 2, 3]|[1, 2, 3]|"}
+{"trial": 2, "task": "h2_08", "cat": "UNCHANGED", "secs": 73, "proxy_requests": 10, "detail": "ERR ValueError: too many values to unpack (expected 2, got 4)"}
+{"trial": 3, "task": "h2_01", "cat": "UNCHANGED", "secs": 86, "proxy_requests": 10, "detail": "[15, 20]|[3.5]|"}
+{"trial": 3, "task": "h2_02", "cat": "PASS", "secs": 18, "proxy_requests": 4, "detail": "NEVER ODD OR EVEN!|palindrome: True|"}
+{"trial": 3, "task": "h2_03", "cat": "UNCHANGED", "secs": 73, "proxy_requests": 12, "detail": "ERR ValueError: invalid literal for int() with base 10: 'x7'"}
+{"trial": 3, "task": "h2_04", "cat": "PASS", "secs": 27, "proxy_requests": 6, "detail": "23.0|"}
+{"trial": 3, "task": "h2_05", "cat": "WRONG_OUTPUT", "secs": 16, "proxy_requests": 5, "detail": "1|1|"}
+{"trial": 3, "task": "h2_06", "cat": "WRONG_OUTPUT", "secs": 21, "proxy_requests": 5, "detail": "[('bo', 54), ('di', 47), ('ann', 31), ('cy', 12)]|"}
+{"trial": 3, "task": "h2_07", "cat": "UNCHANGED", "secs": 69, "proxy_requests": 13, "detail": "[1, 2, 3]|[1, 2, 3]|"}
+{"trial": 3, "task": "h2_08", "cat": "UNCHANGED", "secs": 61, "proxy_requests": 11, "detail": "ERR ValueError: too many values to unpack (expected 2, got 4)"}

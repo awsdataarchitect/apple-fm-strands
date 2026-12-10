@@ -1,0 +1,25 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bicycle -->
+  <rect x="20" y="100" width="60" height="20" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="50" cy="120" r="10" fill="none" stroke="black" stroke-width="2"/>
+  <!-- Handlebars -->
+  <line x1="20" y1="100" x2="10" y2="80" stroke="black" stroke-width="2"/>
+  <line x1="20" y1="100" x2="30" y2="80" stroke="black" stroke-width="2"/>
+  <!-- Wheels -->
+  <circle cx="20" cy="100" r="12" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="80" cy="120" r="12" fill="none" stroke="black" stroke-width="2"/>
+  <!-- Pelican -->
+  <ellipse cx="70" cy="180" rx="25" ry="15" fill="white" stroke="black" stroke-width="2"/>
+  <!-- Pelican body details -->
+  <ellipse cx="70" cy="170" rx="20" ry="10" fill="white"/>
+  <circle cx="90" cy="175" r="5" fill="black"/>
+  <!-- Pelican head -->
+  <circle cx="95" cy="170" r="8" fill="white" stroke="black"/>
+  <!-- Pelican beak -->
+  <polygon points="95,165 102,172 98,168" fill="yellow" stroke="black" stroke-width="1"/>
+  <!-- Pelican legs -->
+  <line x1="80" y1="185" x2="70" y2="200" stroke="black" stroke-width="2"/>
+  <line x1="100" y1="185" x2="110" y2="200" stroke="black" stroke-width="2"/>
+  <!-- Pelican tail -->
+  <polygon points="65,200 60,215 65,200" fill="gray" stroke="black" stroke-width="1"/>
+</svg>

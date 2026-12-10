@@ -1,0 +1,10 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect height="200" width="400" fill="#0077B6" />
+
+  <!-- Hill -->
+  <polygon points="200,150 100,100 200,50" fill="#228B22" />
+
+  <!-- Sun -->
+  <circle cx="250" cy="80" r="40" fill="#FFD700" />
+</svg>

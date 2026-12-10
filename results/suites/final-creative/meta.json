@@ -1,0 +1,30 @@
+{
+ "harnesses": [
+  "strands_cli",
+  "strands_py",
+  "strands_rs"
+ ],
+ "prompts": [
+  [
+   "pelican_benchmark",
+   "Generate an SVG of a pelican riding a bicycle and save it to pelican.svg",
+   3
+  ],
+  [
+   "pelican_code",
+   "Write the SVG code for a drawing of a pelican riding a bicycle and save it to pelican.svg",
+   5
+  ],
+  [
+   "sun_code",
+   "Write the SVG code for a drawing of a yellow sun above a green hill under a blue sky and save it to sun.svg",
+   3
+  ]
+ ],
+ "reply_tokens": 2000,
+ "proxy_file": "proxy.py",
+ "proxy_sha256": "8b2049d582c6af1869420ba3163a9d6ee27176e81a6da2bf7abafe308174a98b",
+ "strands_cli": "0.7.0",
+ "strands_py_libs": "{'strands-harness': '0.7.0', 'strands-agents': '1.69.0'}",
+ "rs_driver_sha256": "3838e4b098a3521114a07921f81fb595d6980fd8d504a6ed0988ca50aa884b08"
+}

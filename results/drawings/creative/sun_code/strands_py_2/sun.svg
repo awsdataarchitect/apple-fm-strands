@@ -1,0 +1,5 @@
+<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="200" fill="#00008B"/> <!-- Blue sky -->
+  <path d="M100,100 L200,100 L200,180 L100,180 Z" fill="#008000"/> <!-- Green hill -->
+  <circle cx="200" cy="120" r="40" fill="#FFD700"/> <!-- Yellow sun -->
+</svg>

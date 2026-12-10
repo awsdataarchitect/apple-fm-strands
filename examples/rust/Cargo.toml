@@ -1,0 +1,9 @@
+[package]
+name = "strands-fm-minimal"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+strands = { version = "0.1", default-features = false, features = ["openai"] }
+strands-harness = { version = "0.1", default-features = false, features = ["openai"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

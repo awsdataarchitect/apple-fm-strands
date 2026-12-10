@@ -1,0 +1,10 @@
+[package]
+name = "strands-rs-driver"
+version = "0.1.0"
+edition = "2021"
+description = "One prompt in, one Strands Rust harness run against the local proxy. Used by harness_suite.py (HARNESS=strands_rs)."
+
+[dependencies]
+strands = { version = "=0.1.0", default-features = false, features = ["openai", "mcp"] }
+strands-harness = { version = "=0.1.0", default-features = false, features = ["openai", "mcp"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

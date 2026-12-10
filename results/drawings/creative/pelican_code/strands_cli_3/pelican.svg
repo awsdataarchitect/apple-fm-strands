@@ -1,0 +1,10 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/1995/00/svg">
+  <circle cx="200" cy="150" r="40" fill="lightblue"/>
+  <circle cx="250" cy="120" r="30" fill="yellow"/>
+  <path d="M150 100 L200 80 L250 100 Z" fill="orange"/>
+  <line x1="180" y1="130" x2="220" y2="140" stroke="black" stroke-width="2"/>
+  <circle cx="170" cy="120" r="15" fill="red"/>
+  <circle cx="230" cy="130" r="15" fill="red"/>
+  <text x="180" y="135" font-size="20" fill="black">Pelican</text>
+  <text x="230" y="135" font-size="18" fill="black">Bicycle</text>
+</svg>

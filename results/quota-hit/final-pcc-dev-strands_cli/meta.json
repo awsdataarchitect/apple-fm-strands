@@ -1,0 +1,20 @@
+{
+ "harness": "strands_cli",
+ "model": "pcc",
+ "set": "dev",
+ "trials": 8,
+ "fake": "",
+ "run_id": "final-pcc",
+ "timeout": 120,
+ "up_url": "http://127.0.0.1:1986",
+ "reply_tokens": "default",
+ "agent_max_tokens": 2000,
+ "repo_commit": "9ad885eeda3c",
+ "repo_dirty": false,
+ "proxy_sha256": "8b2049d582c6af1869420ba3163a9d6ee27176e81a6da2bf7abafe308174a98b",
+ "opencode": "",
+ "strands_cli": "0.7.0",
+ "strands_py_libs": "",
+ "rs_driver_sha256": "",
+ "fm_health": "{\"models\":[{\"name\":\"system\",\"available\":true},{\"name\":\"pcc\",\"quota\":{\"limit_reached\":false,\"approaching_limit\":false},\"available\":true}],\"status\":\"fm serve is running\"}"
+}

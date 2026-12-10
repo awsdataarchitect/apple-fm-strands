@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" xmlns="http://www.w3.org/1995/SVG">
+  <g transform="translate(50, 50)">
+    <!-- Pelican body -->
+    <ellipse cx="0" cy="0" rx="40" ry="20" fill="#FFD700"/>
+    <!-- Pelican head -->
+    <circle cx="0" cy="-20" r="15" fill="#FFD700"/>
+    <!-- Pelican beak -->
+    <polygon points="0,-10 5,-5 0,-15" fill="#FF69B4"/>
+    <!-- Pelican legs -->
+    <line x1="0" y1="-30" x2="0" y2="-50" stroke="black" stroke-width="2"/>
+    <line x1="0" y1="-30" x2="-20" y2="-50" stroke="black" stroke-width="2"/>
+    <!-- Bicycle -->
+    <circle cx="-100" cy="0" r="20" fill="none" stroke="black" stroke-width="2"/>
+    <line x1="-80" y1="0" x2="-80" y2="-20" stroke="black" stroke-width="2"/>
+    <line x1="-80" y1="-20" x2="-70" y2="-40" stroke="black" stroke-width="2"/>
+    <line x1="-70" y1="-40" x2="-70" y2="-60" stroke="black" stroke-width="2"/>
+    <line x1="-70" y1="-60" x2="-60" y2="-40" stroke="black" stroke-width="2"/>
+    <line x1="-60" y1="-40" x2="-50" y2="-50" stroke="black" stroke-width="2"/>
+    <line x1="-50" y1="-50" x2="-40" y2="-40" stroke="black" stroke-width="2"/>
+    <line x1="-40" y1="-40" x2="-30" y2="-30" stroke="black" stroke-width="2"/>
+    <line x1="-30" y1="-30" x2="-20" y2="-20" stroke="black" stroke-width="2"/>
+    <line x1="-20" y1="-20" x2="-10" y2="-20" stroke="black" stroke-width="2"/>
+    <!-- Pelican on bicycle -->
+    <circle cx="-10" cy="-20" r="10" fill="#FFD700"/>
+  </g>
+</svg>

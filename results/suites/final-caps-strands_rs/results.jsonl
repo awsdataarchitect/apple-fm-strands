@@ -1,0 +1,27 @@
+{"check": "read", "trial": 0, "cat": "PASS", "detail": "answer_has_token=True", "secs": 5, "proxy_requests": 2}
+{"check": "read", "trial": 1, "cat": "FAIL", "detail": "answer_has_token=False", "secs": 4, "proxy_requests": 2}
+{"check": "read", "trial": 2, "cat": "PASS", "detail": "answer_has_token=True", "secs": 5, "proxy_requests": 3}
+{"check": "write+shell", "trial": 0, "cat": "PASS", "detail": "hi.py output ok", "secs": 18, "proxy_requests": 8}
+{"check": "write+shell", "trial": 1, "cat": "PASS", "detail": "hi.py output ok", "secs": 11, "proxy_requests": 5}
+{"check": "write+shell", "trial": 2, "cat": "PASS", "detail": "hi.py output ok", "secs": 15, "proxy_requests": 7}
+{"check": "mcp recall (12 tools, stub)", "trial": 0, "cat": "PASS", "detail": "called=1 query={'query': 'project codename'} answer_has_codename=True", "secs": 3, "proxy_requests": 2}
+{"check": "mcp recall (12 tools, stub)", "trial": 1, "cat": "PASS", "detail": "called=1 query={'query': 'project codename'} answer_has_codename=True", "secs": 3, "proxy_requests": 2}
+{"check": "mcp recall (12 tools, stub)", "trial": 2, "cat": "PASS", "detail": "called=1 query={'query': 'project codename'} answer_has_codename=True", "secs": 3, "proxy_requests": 2}
+{"check": "mcp recall (12 tools, stub)", "trial": 3, "cat": "PASS", "detail": "called=1 query={'query': 'project codename'} answer_has_codename=True", "secs": 3, "proxy_requests": 2}
+{"check": "mcp recall (12 tools, stub)", "trial": 4, "cat": "PASS", "detail": "called=1 query={'query': 'project codename'} answer_has_codename=True", "secs": 3, "proxy_requests": 2}
+{"check": "mcp recall (12 tools, stub)", "trial": 5, "cat": "PASS", "detail": "called=1 query={'query': 'project codename'} answer_has_codename=True", "secs": 3, "proxy_requests": 2}
+{"check": "mcp count (stub, 23 to 47 items)", "trial": 0, "cat": "PASS", "detail": "asked N=42 answer=['42']", "secs": 3, "proxy_requests": 2}
+{"check": "mcp count (stub, 23 to 47 items)", "trial": 1, "cat": "PASS", "detail": "asked N=33 answer=['33']", "secs": 3, "proxy_requests": 2}
+{"check": "mcp count (stub, 23 to 47 items)", "trial": 2, "cat": "FAIL", "detail": "asked N=43 answer=['42']", "secs": 7, "proxy_requests": 3}
+{"check": "mcp count (stub, 23 to 47 items)", "trial": 3, "cat": "FAIL", "detail": "asked N=43 answer=['42']", "secs": 7, "proxy_requests": 3}
+{"check": "mcp count (stub, 23 to 47 items)", "trial": 4, "cat": "PASS", "detail": "asked N=29 answer=['29']", "secs": 3, "proxy_requests": 2}
+{"check": "mcp count (stub, 23 to 47 items)", "trial": 5, "cat": "FAIL", "detail": "asked N=42 answer=['41']", "secs": 7, "proxy_requests": 3}
+{"check": "svg circle", "trial": 0, "cat": "PASS", "detail": "circle.svg ok", "secs": 10, "proxy_requests": 4}
+{"check": "svg circle", "trial": 1, "cat": "PASS", "detail": "circle.svg ok", "secs": 10, "proxy_requests": 4}
+{"check": "svg circle", "trial": 2, "cat": "PASS", "detail": "circle.svg ok", "secs": 11, "proxy_requests": 4}
+{"check": "html button", "trial": 0, "cat": "PASS", "detail": "index.html ok", "secs": 10, "proxy_requests": 4}
+{"check": "html button", "trial": 1, "cat": "PASS", "detail": "index.html ok", "secs": 21, "proxy_requests": 9}
+{"check": "html button", "trial": 2, "cat": "PASS", "detail": "index.html ok", "secs": 26, "proxy_requests": 10}
+{"check": "fizzbuzz", "trial": 0, "cat": "FAIL", "detail": "fizz.py output ok", "secs": 14, "proxy_requests": 4}
+{"check": "fizzbuzz", "trial": 1, "cat": "FAIL", "detail": "fizz.py output ok", "secs": 25, "proxy_requests": 10}
+{"check": "fizzbuzz", "trial": 2, "cat": "FAIL", "detail": "fizz.py output ok", "secs": 17, "proxy_requests": 5}

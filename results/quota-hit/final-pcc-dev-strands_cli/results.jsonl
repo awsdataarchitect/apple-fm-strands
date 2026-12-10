@@ -1,0 +1,30 @@
+{"trial": 0, "task": "count 1-3 to 1-5", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "1|2|3|4|5|"}
+{"trial": 0, "task": "change greeting", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "goodbye bob|"}
+{"trial": 0, "task": "fix bug", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "5|"}
+{"trial": 0, "task": "add line", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "10|15|"}
+{"trial": 0, "task": "rename var everywhere", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "3|"}
+{"trial": 1, "task": "count 1-3 to 1-5", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "1|2|3|4|5|"}
+{"trial": 1, "task": "change greeting", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "goodbye bob|"}
+{"trial": 1, "task": "fix bug", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "5|"}
+{"trial": 1, "task": "add line", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "10|15|"}
+{"trial": 1, "task": "rename var everywhere", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "3|"}
+{"trial": 2, "task": "count 1-3 to 1-5", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "1|2|3|4|5|"}
+{"trial": 2, "task": "change greeting", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "goodbye bob|"}
+{"trial": 2, "task": "fix bug", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "5|"}
+{"trial": 2, "task": "add line", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "10|15|"}
+{"trial": 2, "task": "rename var everywhere", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "3|"}
+{"trial": 3, "task": "count 1-3 to 1-5", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "1|2|3|4|5|"}
+{"trial": 3, "task": "change greeting", "cat": "PASS", "secs": 8, "proxy_requests": 4, "detail": "goodbye bob|"}
+{"trial": 3, "task": "fix bug", "cat": "INVALID", "secs": 74, "proxy_requests": 0, "detail": "-1|"}
+{"trial": 3, "task": "add line", "cat": "INVALID", "secs": 92, "proxy_requests": 0, "detail": "10|"}
+{"trial": 3, "task": "rename var everywhere", "cat": "INVALID", "secs": 57, "proxy_requests": 0, "detail": "PROBE False|"}
+{"trial": 4, "task": "count 1-3 to 1-5", "cat": "INVALID", "secs": 87, "proxy_requests": 0, "detail": "1|2|3|"}
+{"trial": 4, "task": "change greeting", "cat": "INVALID", "secs": 52, "proxy_requests": 0, "detail": "hello bob|"}
+{"trial": 4, "task": "fix bug", "cat": "INVALID", "secs": 80, "proxy_requests": 0, "detail": "-1|"}
+{"trial": 4, "task": "add line", "cat": "INVALID", "secs": 22, "proxy_requests": 0, "detail": "10|"}
+{"trial": 4, "task": "rename var everywhere", "cat": "INVALID", "secs": 62, "proxy_requests": 0, "detail": "PROBE False|"}
+{"trial": 5, "task": "count 1-3 to 1-5", "cat": "INVALID", "secs": 67, "proxy_requests": 0, "detail": "1|2|3|"}
+{"trial": 5, "task": "change greeting", "cat": "INVALID", "secs": 71, "proxy_requests": 0, "detail": "hello bob|"}
+{"trial": 5, "task": "fix bug", "cat": "INVALID", "secs": 33, "proxy_requests": 0, "detail": "-1|"}
+{"trial": 5, "task": "add line", "cat": "INVALID", "secs": 75, "proxy_requests": 0, "detail": "10|"}
+{"trial": 5, "task": "rename var everywhere", "cat": "INVALID", "secs": 67, "proxy_requests": 0, "detail": "PROBE False|"}

@@ -1,0 +1,20 @@
+{
+ "harness": "strands_rs",
+ "model": "system",
+ "set": "dev",
+ "trials": 8,
+ "fake": "",
+ "run_id": "final",
+ "timeout": 120,
+ "up_url": "http://127.0.0.1:1986",
+ "reply_tokens": "default",
+ "agent_max_tokens": 2000,
+ "repo_commit": "9ad885eeda3c",
+ "repo_dirty": false,
+ "proxy_sha256": "8b2049d582c6af1869420ba3163a9d6ee27176e81a6da2bf7abafe308174a98b",
+ "opencode": "",
+ "strands_cli": "",
+ "strands_py_libs": "",
+ "rs_driver_sha256": "3838e4b098a3521114a07921f81fb595d6980fd8d504a6ed0988ca50aa884b08",
+ "fm_health": "{\"models\":[{\"name\":\"system\",\"available\":true},{\"name\":\"pcc\",\"quota\":{\"limit_reached\":false,\"approaching_limit\":false},\"available\":true}],\"status\":\"fm serve is running\"}"
+}
